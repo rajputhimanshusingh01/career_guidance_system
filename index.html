@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pathfinder | Career Guidance</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+ <div class="logo">
+  <div class="logo-icon"><i class="fa-solid fa-compass"></i></div>
+  pathfinder
+ </div>
+ <div class="nav-actions">
+  <button class="nav-link" id="navMatches" hidden onclick="showResults()">My report</button>
+  <button class="nav-pill" onclick="window.scrollTo({top:0,behavior:'smooth'})">Explore</button>
+ </div>
+</nav>
+
+<main>
+
+<!-- =========================
+ PAGE 1: HOME
+========================= -->
+
+<section class="page container" id="home">
+
+ <div class="home-hero">
+
+  <div>
+   <div class="eyebrow">A LITTLE CLARITY GOES A LONG WAY</div>
+
+   <h1>Your next step <span>is still yours to find.</span></h1>
+
+   <p class="subtitle">
+    A thoughtful guide to career directions that fit what you enjoy,
+    what you do well, and how you like to think.
+    No pressure to have it all figured out.
+   </p>
+
+   <div class="hero-actions">
+    <button class="primary-btn" onclick="showGuidance()">
+     Start exploring <i class="fa-solid fa-arrow-right"></i>
+    </button>
+   </div>
+
+   <div class="trust-row">
+    <div class="trust-icon"><i class="fa-solid fa-lock"></i></div>
+    <p><strong>Your journey, your choices</strong><br>
+    A short guided experience · About 5–8 minutes</p>
+   </div>
+  </div>
+
+  <div class="hero-art">
+   <div class="art-circle">
+    <svg viewBox="0 0 330 330" fill="none">
+     <path d="M20 260 Q125 75 300 130" stroke="#287767" stroke-width="2"/>
+     <path d="M90 260 Q200 145 320 250" stroke="#c9795e" stroke-width="2"/>
+     <path d="M245 240 L275 210 L300 230 L280 260 Z" stroke="#287767" stroke-width="4"/>
+     <circle cx="260" cy="120" r="8" fill="#fffdf8"/>
+     <circle cx="90" cy="235" r="5" fill="#287767"/>
+    </svg>
+   </div>
+   <div class="art-card card-one">
+    Your future is open
+    <strong>Explore possibilities</strong>
+   </div>
+   <div class="art-card card-two">
+    One step at a time
+    <strong>Curiosity counts</strong>
+   </div>
+  </div>
+
+ </div>
+
+ <div class="home-strip">
+  <div>
+   <h2>You don't need one perfect answer.</h2>
+   <p>Start with a few possibilities. Learn what each path involves.</p>
+  </div>
+  <button class="secondary-btn" onclick="showGuidance()">
+   Explore career tips <i class="fa-solid fa-arrow-right"></i>
+  </button>
+ </div>
+
+ <section class="home-process">
+  <div class="section-heading">
+   <div class="eyebrow">YOUR JOURNEY</div>
+   <h2>Three simple steps to get started.</h2>
+  </div>
+
+  <div class="process-grid">
+   <div class="process-card">
+    <small>01 / REFLECT</small>
+    <h3>Understand yourself</h3>
+    <p>Discover the topics, activities and subjects that make you curious.</p>
+   </div>
+   <div class="process-card">
+    <small>02 / DISCOVER</small>
+    <h3>Explore your strengths</h3>
+    <p>Identify the skills and approaches that come naturally to you.</p>
+   </div>
+   <div class="process-card">
+    <small>03 / EXPLORE</small>
+    <h3>Find possible directions</h3>
+    <p>Explore career ideas and discover practical ways to get started.</p>
+   </div>
+  </div>
+ </section>
+
+</section>
+
+
+<!-- =========================
+ PAGE 2: CAREER GUIDANCE
+========================= -->
+
+<section class="page container" id="guidance" hidden>
+
+ <div class="guidance-header">
+  <div class="eyebrow">YOUR CAREER EXPLORATION GUIDE</div>
+
+  <h1 class="main-title">
+   Before choosing a career, <span style="color:var(--green)">start with yourself.</span>
+  </h1>
+
+  <p class="subtitle" style="max-width:700px">
+   A career is more than a job title. It is about what interests you,
+   the skills you want to develop, and the kind of work you want to do.
+   Here are a few things worth understanding first.
+  </p>
+ </div>
+
+ <div class="guidance-banner">
+  <div class="banner-icon">
+   <i class="fa-regular fa-lightbulb"></i>
+  </div>
+  <div>
+   <h3>A small reminder before you begin</h3>
+   <p>
+    You do not need to know your entire future today.
+    Explore, ask questions, try things, and allow your interests to grow.
+   </p>
+  </div>
+ </div>
+
+
+ <!-- CAREER TIPS -->
+
+ <div class="section-heading">
+  <div class="eyebrow">01 / CAREER GUIDANCE</div>
+  <h2>5 things to know before choosing a career.</h2>
+  <p>Use these ideas as a starting point for making thoughtful decisions.</p>
+ </div>
+
+ <div class="tips-grid">
+
+  <article class="tip-card">
+   <div class="tip-icon"><i class="fa-solid fa-compass"></i></div>
+   <small>TIP 01</small>
+   <h3>Know your interests</h3>
+   <p>
+    Think about the subjects, activities and problems that naturally
+    make you curious. Your interests can help you identify directions
+    worth exploring.
+   </p>
+  </article>
+
+  <article class="tip-card">
+   <div class="tip-icon"><i class="fa-solid fa-bolt"></i></div>
+   <small>TIP 02</small>
+   <h3>Recognise your strengths</h3>
+   <p>
+    Notice what you are good at, what you enjoy practising,
+    and what other people often ask you for help with.
+   </p>
+  </article>
+
+  <article class="tip-card">
+   <div class="tip-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+   <small>TIP 03</small>
+   <h3>Research career options</h3>
+   <p>
+    Learn about different roles, education requirements,
+    responsibilities and the real working environment before deciding.
+   </p>
+  </article>
+
+  <article class="tip-card">
+   <div class="tip-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+   <small>TIP 04</small>
+   <h3>Build useful skills</h3>
+   <p>
+    Communication, problem-solving, creativity and digital skills
+    can support you across many different career directions.
+   </p>
+  </article>
+
+  <article class="tip-card">
+   <div class="tip-icon"><i class="fa-solid fa-flask"></i></div>
+   <small>TIP 05</small>
+   <h3>Experiment before deciding</h3>
+   <p>
+    Try small projects, online learning, volunteering or internships
+    to understand whether a particular field feels right.
+   </p>
+  </article>
+
+  <article class="tip-card">
+   <div class="tip-icon"><i class="fa-solid fa-seedling"></i></div>
+   <small>BONUS TIP</small>
+   <h3>Give yourself time</h3>
+   <p>
+    Your interests and abilities can change. It is completely normal
+    to explore more than one direction before finding your path.
+   </p>
+  </article>
+
+ </div>
+
+
+ <!-- CAREER FIELDS + COURSES -->
+
+ <section class="field-section">
+
+  <div class="section-heading">
+   <div class="eyebrow">02 / EXPLORE THE POSSIBILITIES</div>
+   <h2>Which world interests you?</h2>
+   <p>Tap a field to see beginner courses, degree options, skills to build and roles you could grow into.</p>
+  </div>
+
+  <div class="field-grid" id="fieldGrid">
+
+   <button type="button" class="field-card" data-field="tech" onclick="selectField('tech')" aria-pressed="false">
+    <div class="field-icon">💻</div>
+    <h3>Technology &amp; AI</h3>
+    <p>Build digital solutions, develop software and explore intelligent technologies.</p>
+    <div class="examples">Software Developer · AI Specialist · Cybersecurity Analyst</div>
+    <span class="field-cta">View courses →</span>
+   </button>
+
+   <button type="button" class="field-card" data-field="design" onclick="selectField('design')" aria-pressed="false">
+    <div class="field-icon">🎨</div>
+    <h3>Design &amp; Creativity</h3>
+    <p>Use imagination and design thinking to create meaningful experiences.</p>
+    <div class="examples">Graphic Designer · UX Designer · Animator</div>
+    <span class="field-cta">View courses →</span>
+   </button>
+
+   <button type="button" class="field-card" data-field="science" onclick="selectField('science')" aria-pressed="false">
+    <div class="field-icon">🔬</div>
+    <h3>Science &amp; Research</h3>
+    <p>Investigate questions, analyse evidence and discover new information.</p>
+    <div class="examples">Researcher · Scientist · Data Analyst</div>
+    <span class="field-cta">View courses →</span>
+   </button>
+
+   <button type="button" class="field-card" data-field="people" onclick="selectField('people')" aria-pressed="false">
+    <div class="field-icon">🤝</div>
+    <h3>People &amp; Society</h3>
+    <p>Support communities, improve wellbeing and help people learn and grow.</p>
+    <div class="examples">Educator · Social Worker · Counsellor</div>
+    <span class="field-cta">View courses →</span>
+   </button>
+
+   <button type="button" class="field-card" data-field="business" onclick="selectField('business')" aria-pressed="false">
+    <div class="field-icon">📈</div>
+    <h3>Business &amp; Finance</h3>
+    <p>Understand markets, solve business problems and manage resources.</p>
+    <div class="examples">Entrepreneur · Financial Analyst · Marketer</div>
+    <span class="field-cta">View courses →</span>
+   </button>
+
+   <button type="button" class="field-card" data-field="environment" onclick="selectField('environment')" aria-pressed="false">
+    <div class="field-icon">🌿</div>
+    <h3>Environment &amp; Nature</h3>
+    <p>Study ecosystems and contribute to environmental sustainability.</p>
+    <div class="examples">Environmental Scientist · Ecologist · Conservationist</div>
+    <span class="field-cta">View courses →</span>
+   </button>
+
+  </div>
+
+  <p class="field-hint" id="fieldHint">
+   <i class="fa-regular fa-hand-pointer"></i> Pick any field above. You can switch as often as you like.
+  </p>
+
+  <!-- Field detail panel (filled by JavaScript) -->
+
+  <div class="field-panel" id="fieldPanel" hidden>
+
+   <div class="panel-head">
+    <div class="panel-icon" id="panelIcon"></div>
+    <div>
+     <h3 id="panelTitle"></h3>
+     <p id="panelIntro"></p>
+    </div>
+   </div>
+
+   <div class="panel-tabs" role="tablist" aria-label="Field details">
+    <button type="button" class="panel-tab active" data-tab="courses" role="tab" aria-selected="true" onclick="setFieldTab('courses')">Beginner courses</button>
+    <button type="button" class="panel-tab" data-tab="degrees" role="tab" aria-selected="false" onclick="setFieldTab('degrees')">Degrees &amp; programs</button>
+    <button type="button" class="panel-tab" data-tab="skills" role="tab" aria-selected="false" onclick="setFieldTab('skills')">Skills to build</button>
+   </div>
+
+   <div class="panel-body" id="panelBody"></div>
+
+   <div class="panel-roles">
+    <div class="detail-title">ROLES YOU COULD GROW INTO</div>
+    <div class="role-chips" id="panelRoles"></div>
+   </div>
+
+   <p class="panel-note">
+    Course and programme names are starting points. Check each platform or institution
+    for current availability, fees and eligibility before enrolling.
+   </p>
+
+  </div>
+
+ </section>
+
+
+ <!-- CTA -->
+
+ <section class="guidance-bottom">
+  <div>
+   <div class="eyebrow" style="color:#e7c99a">YOUR NEXT STEP</div>
+   <h2>Ready to see where you stand?</h2>
+   <p>
+    Choose a field, then answer easy, medium and hard questions
+    about it. You will get a progress report with your strengths,
+    topics to revisit and suggested next steps.
+   </p>
+  </div>
+
+  <button class="primary-btn" onclick="startAssessment()">
+   Start my assessment <i class="fa-solid fa-arrow-right"></i>
+  </button>
+ </section>
+
+</section>
+
+
+<!-- =========================
+ PAGE 3: ASSESSMENT
+========================= -->
+
+<section class="page container assessment" id="assessment" hidden>
+
+ <div class="assessment-layout">
+
+  <aside class="sidebar">
+   <h2>Your assessment</h2>
+   <p>Pick your field, then answer easy, medium and hard questions. It shows where to start, not a final verdict.</p>
+
+   <div class="progress-track">
+    <span id="progressFill"></span>
+   </div>
+
+   <ol class="step-list" id="stepList">
+    <li class="active"><span>1</span>Stage</li>
+    <li><span>2</span>Field</li>
+    <li><span>3</span>Easy</li>
+    <li><span>4</span>Medium</li>
+    <li><span>5</span>Hard</li>
+   </ol>
+  </aside>
+
+
+  <div class="question-card">
+
+   <div id="questionContent"></div>
+
+   <div class="question-footer">
+    <button class="back-btn" id="backQuestion" onclick="previousStep()">
+     ← Back
+    </button>
+
+    <button class="next-btn" id="nextQuestion" onclick="nextStep()">
+     Continue →
+    </button>
+   </div>
+
+  </div>
+
+ </div>
+
+</section>
+
+
+<!-- =========================
+ PAGE 4: RESULTS
+========================= -->
+
+<section class="page container results" id="results" hidden>
+
+ <div class="results-header">
+
+  <div>
+   <div class="eyebrow">YOUR PROGRESS REPORT</div>
+   <h1>Your progress report.</h1>
+   <p id="reportIntro"></p>
+  </div>
+
+  <div class="result-actions">
+   <button class="secondary-btn" onclick="retakeAssessment()">
+    <i class="fa-solid fa-rotate-left"></i> Retake this field
+   </button>
+
+   <button class="secondary-btn" onclick="changeField()">
+    <i class="fa-solid fa-shuffle"></i> Try another field
+   </button>
+
+   <button class="print-btn" onclick="window.print()">
+    <i class="fa-solid fa-print"></i> Print or save
+   </button>
+  </div>
+
+ </div>
+
+
+ <div class="explain">
+  <strong><i class="fa-regular fa-lightbulb"></i> How to read this.</strong>
+  Each level (Easy, Medium, Hard) has 4 questions, so the overall score is your correct answers out of 12.
+  A level is <em>Strong</em> at 75% or more, <em>Growing</em> at 50–74% and <em>Needs practice</em> below 50%.
+  Overall rating: Beginner below 35%, Developing 35–59%, Proficient 60–79%, Advanced 80% and above.
+ </div>
+
+
+ <div id="reportRoot"></div>
+
+
+ <div class="results-note">
+  <strong>Remember:</strong> This is a short check, not an exam. It shows where you can start
+  and what to practise next. It does not measure your potential or decide your future.
+  Explore real courses, projects and people working in the field before making decisions.
+ </div>
+
+</section>
+
+</main>
+
+
+<footer>
+ <div class="container">
+  <strong>pathfinder</strong> · Explore your interests. Discover your possibilities.
+ </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
